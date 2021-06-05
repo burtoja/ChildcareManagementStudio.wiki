@@ -1,0 +1,2 @@
+# Project Overview
+CCM Studio is an ERP system designed specifically for child care centers. Its modules allow users to track all four major categories of child care center management: teachers, students, classrooms, and payments. CCM Studio provides an advanced set of features that enables administrators to track and manage all of this information in a single place, eliminating the need for spreadsheets, hardcopy filing systems, etc.
